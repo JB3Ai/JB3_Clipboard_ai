@@ -43,6 +43,10 @@ npm run build
 
 The commands are from `package.json`; they were not run in this documentation review.
 
+## Development resources
+
+- [Original Clipboard project in Google AI Studio](https://ai.studio/apps/046763cc-3b4f-4ea7-a354-0c6a15aee757)
+
 ## Security and release status
 
 **Development / production security review required.** The historical `RUN_LOCAL.md` describes mock authentication using local storage, while other project documents describe later Supabase authentication and RLS features. These are not equivalent security guarantees. Do not use this README as certification of access controls or deploy with sensitive data before testing current authentication, authorisation, storage policies and deployment configuration.
