@@ -49,7 +49,7 @@ The commands are from `package.json`; they were not run in this documentation re
 
 ## Security and release status
 
-**Development / production security review required.** The historical `RUN_LOCAL.md` describes mock authentication using local storage, while other project documents describe later Supabase authentication and RLS features. These are not equivalent security guarantees. Do not use this README as certification of access controls or deploy with sensitive data before testing current authentication, authorisation, storage policies and deployment configuration.
+**Development / production security review required.** The `RUN_LOCAL.md` mock-authentication instructions describe a **historical prototype flow**, not a security assurance for the current application. Current source includes Supabase authentication integration and an Edge Function call for PIN verification (`services/auth.ts`), but these implementations have **not been independently validated**. Before handling sensitive data, verify the deployed authentication flow, server-side PIN enforcement, authorisation, row-level security policies, storage access and deployment configuration. This README does not certify production access controls.
 
 ## JB³ ecosystem
 
